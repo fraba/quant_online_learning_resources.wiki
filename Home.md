@@ -16,7 +16,7 @@
 ## Quantitative Research Methodology (GOV2000)
 * Matthew Blackwell
 * Harvard University
-* [webpage](http://www.mattblackwell.org/files/teaching/gov2000-syllabus.pdf) [This is only the syllabus, the course lectures and materials are now offline...]
+* [webpage](http://www.mattblackwell.org/files/teaching/gov2000-syllabus.pdf) [This is only the syllabus, video lectures and materials are now offline...]
 
 ## Advanced quantitative research methodology (GOV2001)
 * Gary King
