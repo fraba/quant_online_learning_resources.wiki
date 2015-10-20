@@ -1,5 +1,10 @@
 # Math
 
+## Calculus one
+* Jim Fowler
+* Ohio State University
+* [webpage](https://www.coursera.org/learn/calculus1)
+
 ## Linear algebra
 * Gilbert Strang
 * MIT
@@ -8,10 +13,27 @@
 
 # Quantitative methods
 
+## Quantitative Research Methodology (GOV2000)
+* Matthew Blackwell
+* Harvard University
+* [webpage](http://www.mattblackwell.org/files/teaching/gov2000-syllabus.pdf) [This is only the syllabus, the course lectures and materials are now offline...]
+
 ## Advanced quantitative research methodology (GOV2001)
 * Gary King
 * Harvard University
 * [webpage](http://projects.iq.harvard.edu/gov2001/home)
+
+## Social network analysis
+* Lada Adamic
+* University of Michigan
+* [webpage](https://www.coursera.org/course/sna)
+
+## Natural language processing
+* Michael Collins
+* Columbia University
+* [webpage](https://www.coursera.org/course/nlangp)
+
+***
 
 # R
 
@@ -24,3 +46,15 @@
 * Roger D. Peng
 * Johns Hopkins University
 * [webpage](https://www.coursera.org/course/rprog)
+
+## Getting and Cleaning Data (Introduction to R - Part 3)
+* Jeff Leek
+* Johns Hopkins University
+* [webpage](https://www.coursera.org/course/getdata)
+
+# Python
+
+##
+* Python (Introduction)
+* codacademy 
+* [webpage](https://www.codecademy.com/en/tracks/python)
