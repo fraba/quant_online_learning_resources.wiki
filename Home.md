@@ -10,6 +10,15 @@
 * MIT
 * [webpage](http://ocw.mit.edu/courses/mathematics/18-06-linear-algebra-spring-2010/)
 
+## Probability theory
+* [Jeff Miller] (https://stat.duke.edu/~jwm40/)
+* Duke University
+* [Youtube playlist] (https://www.youtube.com/playlist?list=PL17567A1A3F5DB5E4)
+
+## Machine learning
+* [Jeff Miller] (https://stat.duke.edu/~jwm40/)
+* Duke University 
+* [Youtube playlist] (https://www.youtube.com/playlist?list=PLD0F06AA0D2E8FFBA)
 
 # Quantitative methods
 
